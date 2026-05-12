@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Website</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="speak">Welcome To My Website</h1>
+  </header>
+
+  <main>
+
+    <p class="speak">
+      Yeh website voice controlled hai.
+    </p>
+
+    <p class="speak">
+      You can navigate using voice commands.
+    </p>
+
+    <div id="normalControls">
+      <button onclick="goNext()">Next</button>
+      <button onclick="goPrevious()">Previous</button>
+      <button onclick="openNotes()">Notes</button>
+    </div>
+
+    <div class="toggle-area">
+      <label>
+        Voice Mode
+        <input type="checkbox" id="modeToggle">
+      </label>
+    </div>
+
+    <div id="status"></div>
+
+  </main>
+
+  <script src="speech.js"></script>
+  <script src="commands.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>About Page</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1 class="speak">
+      About This Website
+    </h1>
+  </header>
+
+  <main>
+
+    <p class="speak">
+      Yeh ek voice controlled multilingual website hai.
+    </p>
+
+    <p class="speak">
+      You can use voice commands for navigation.
+    </p>
+
+    <p class="speak">
+      Aap notes bhi bana sakte hain using speech to text.
+    </p>
+
+    <!-- NORMAL BUTTONS -->
+
+    <div id="normalControls">
+
+      <button onclick="goHome()">
+        Home
+      </button>
+
+      <button onclick="goNext()">
+        Notes
+      </button>
+
+      <button onclick="goPrevious()">
+        Previous
+      </button>
+
+    </div>
+
+    <!-- TOGGLE -->
+
+    <div class="toggle-area">
+
+      <label>
+        Voice Mode
+
+        <input type="checkbox" id="modeToggle">
+
+      </label>
+
+    </div>
+
+    <!-- STATUS -->
+
+    <div id="status">
+      Waiting for command...
+    </div>
+
+  </main>
+
+  <!-- JS FILES -->
+
+  <script src="speech.js"></script>
+  <script src="commands.js"></script>
+  <script src="app.js"></script>
+
+  <!-- PAGE SPECIFIC JS -->
+
+  <script>
+
+    window.onload = () => {
+
+      speakPageContent();
+
+    };
+
+    function goHome() {
+
+      window.location.href = "index.html";
+
+    }
+
+    function goNext() {
+
+      window.location.href = "notes.html";
+
+    }
+
+    function goPrevious() {
+
+      window.history.back();
+
+    }
+
+  </script>
+
+</body>
+</html>
